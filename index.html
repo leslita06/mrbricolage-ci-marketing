@@ -1,0 +1,87 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mr.Bricolage Côte d'Ivoire · proposition de page d'accueil</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,sans-serif;color:#141414;background:#fff}
+a{color:inherit;text-decoration:none}h1,h2,h3{font-family:Archivo,sans-serif;letter-spacing:-.02em}
+.top{background:#141414;color:#fff;font-size:14px;text-align:center;padding:9px}
+header{position:sticky;top:0;background:#fff;z-index:9;border-bottom:1px solid #eee}
+.hd{max-width:1200px;margin:auto;display:flex;align-items:center;gap:24px;padding:14px 20px}.hd img{height:42px}
+.search{flex:1;display:flex;border:2px solid #141414;border-radius:999px;overflow:hidden}.search input{flex:1;border:0;padding:12px 18px;font:500 15px Inter;outline:0}
+.search button{background:#E30613;color:#fff;border:0;padding:0 22px;font:700 14px Inter}
+.hwa{background:#25D366;color:#fff;font-weight:700;padding:11px 18px;border-radius:999px;white-space:nowrap}
+nav{max-width:1200px;margin:auto;display:flex;gap:26px;padding:0 20px 12px;font-weight:600;font-size:15px;overflow:auto}nav a:hover{color:#E30613}
+.hero{max-width:1200px;margin:24px auto;padding:0 20px;display:grid;grid-template-columns:1.5fr 1fr;gap:20px}
+.h1{background:linear-gradient(140deg,#E30613,#9b0010);color:#fff;border-radius:28px;padding:48px;position:relative;overflow:hidden;min-height:380px}
+.h1 small{font-weight:700;letter-spacing:.14em;font-size:13px;opacity:.85}.h1 h1{font-size:58px;line-height:.95;margin:14px 0}
+.h1 p{font-size:18px;max-width:340px;opacity:.95}.h1 .cta{display:inline-block;margin-top:24px;background:#fff;color:#E30613;font-weight:800;padding:14px 24px;border-radius:999px}
+.h1 img{position:absolute;right:20px;bottom:20px;width:300px;background:#fff;border-radius:24px;padding:16px}
+.h2{display:grid;gap:20px}.mini{border-radius:24px;padding:28px;background:#F4F1EC;display:flex;flex-direction:column;justify-content:space-between}
+.mini h2{font-size:28px}.mini.dk{background:#141414;color:#fff}.mini a{font-weight:700;color:#E30613}
+.trust{max-width:1200px;margin:10px auto 30px;padding:0 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.trust div{border:1px solid #eee;border-radius:18px;padding:16px;font-size:14px}.trust b{display:block;font-size:16px;margin-bottom:2px}
+.sec{max-width:1200px;margin:0 auto 50px;padding:0 20px}.sec h2{font-size:36px;margin-bottom:6px}.sub{color:#666;margin-bottom:20px}
+.chips{display:flex;gap:10px;margin-bottom:22px;flex-wrap:wrap}.chip{border:1.5px solid #ddd;border-radius:999px;padding:9px 18px;font-weight:600;cursor:pointer;background:#fff}
+.chip.on{background:#141414;color:#fff;border-color:#141414}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{border:1px solid #eee;border-radius:22px;padding:16px;position:relative;display:flex;flex-direction:column;gap:10px;transition:.2s}.card:hover{box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.ph{height:190px;display:flex;align-items:center;justify-content:center}.ph img{max-height:180px;max-width:100%}
+.card h3{font:600 15px Inter;min-height:38px}.pr b{font:900 22px Archivo;color:#E30613}.pr s{color:#999;margin-left:8px;font-size:14px}
+.badge{position:absolute;top:12px;left:12px;background:#E30613;color:#fff;font:800 13px Archivo;padding:5px 9px;border-radius:9px}
+.wa{margin-top:auto;text-align:center;background:#25D366;color:#fff;font-weight:700;padding:11px;border-radius:12px;font-size:14px}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,300px)) 1fr;gap:20px;align-items:center}
+video{width:100%;border-radius:22px;background:#000;aspect-ratio:9/16}
+.conseil{background:#EEF3EA;border-radius:24px;padding:30px}.conseil h3{font-size:26px;margin-bottom:10px}.conseil li{margin:8px 0 8px 18px}
+footer{background:#141414;color:#ccc;padding:40px 20px;font-size:14px}footer .in{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fab{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;font-weight:800;padding:15px 20px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.2);z-index:10}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.h1 h1{font-size:40px}.h1 img{position:static;width:100%;margin-top:20px}.hwa,.search button{display:none}.hd{flex-wrap:wrap}.search{order:3;flex-basis:100%}
+.trust{grid-template-columns:1fr 1fr}.vids{grid-template-columns:1fr 1fr}.conseil{grid-column:1/-1}.grid{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<div class="top">🎄 Fêtes de fin d'année : jusqu'à -49 % sur les luminaires, jusqu'au 31 décembre</div>
+<header><div class="hd"><img src="img/logo.png" alt="Mr.Bricolage"><form class="search" onsubmit="return false"><input placeholder="Perceuse, peinture, pot de fleurs…"><button>Rechercher</button></form>
+<a class="hwa" href="https://wa.me/2250595996025?text=Bonjour" target="_blank">WhatsApp 05 95 99 60 25</a></div>
+<nav><a href="#prod">Jardin</a><a href="#prod">Bricolage</a><a href="#prod">Aménagement</a><a href="#prod">Décoration</a><a href="#prod" style="color:#E30613">Bons coûts</a><a href="#conseils">Conseils</a><a href="#mag">Magasin</a></nav></header>
+<section class="hero"><div class="h1"><small>JUSQU'AU 31 DÉCEMBRE</small><h1>La maison s'allume,<br>les prix baissent.</h1><p>Plafonniers, appliques et rubans LED TRIO jusqu'à -49 %.</p>
+<a class="cta" href="#prod">Voir les offres</a><img src="img/corbie.jpg" alt=""></div>
+<div class="h2"><div class="mini dk"><h2>Commandez sur WhatsApp, retirez en magasin</h2><a href="https://wa.me/2250595996025?text=Bonjour" target="_blank" style="color:#25D366">Écrire au 05 95 99 60 25 →</a></div>
+<div class="mini"><h2>Votre carte de fidélité, utilisable en magasin</h2><a href="#mag">Trouver le magasin →</a></div></div></section>
+<div class="trust"><div><b>Grandes marques</b>Kärcher, Jacob Delafon, TRIO…</div><div><b>Conseil en magasin</b>Une équipe pour vos projets</div><div><b>Commande WhatsApp</b>Réponse rapide, retrait au magasin</div><div><b>Carte de fidélité</b>Pour les clients réguliers</div></div>
+<section class="sec" id="prod"><h2>Notre sélection du moment</h2><p class="sub">Prix relevés sur mr-bricolage.ci</p>
+<div class="chips"><span class="chip on" data-f="*">Tout</span><span class="chip" data-f="Décoration">Décoration</span><span class="chip" data-f="Bricolage">Bricolage</span><span class="chip" data-f="Jardin">Jardin</span><span class="chip" data-f="Aménagement">Aménagement</span></div>
+<div class="grid"><article class="card" data-cat="Décoration"><span class="badge">-49 %</span>
+<div class="ph"><img src="img/corbie.jpg" alt="Plafonnier CORBIE LED 27 W" loading="lazy"></div><h3>Plafonnier CORBIE LED 27 W</h3>
+<div class="pr"><b>117 800 F</b><s>232 000 F</s></div>
+<a class="wa" href="https://wa.me/2250595996025?text=Bonjour%2C%20je%20souhaite%20commander%20%3A%20Plafonnier%20CORBIE%20LED%2027%20W" target="_blank">Commander sur WhatsApp</a></article><article class="card" data-cat="Décoration"><span class="badge">-47 %</span>
+<div class="ph"><img src="img/applique.jpg" alt="Applique CARLO LED 15 W" loading="lazy"></div><h3>Applique CARLO LED 15 W</h3>
+<div class="pr"><b>49 200 F</b><s>93 000 F</s></div>
+<a class="wa" href="https://wa.me/2250595996025?text=Bonjour%2C%20je%20souhaite%20commander%20%3A%20Applique%20CARLO%20LED%2015%20W" target="_blank">Commander sur WhatsApp</a></article><article class="card" data-cat="Décoration"><span class="badge">-45 %</span>
+<div class="ph"><img src="img/ruban.jpg" alt="Ruban lumineux STRIPE 5 m" loading="lazy"></div><h3>Ruban lumineux STRIPE 5 m</h3>
+<div class="pr"><b>15 700 F</b><s>28 500 F</s></div>
+<a class="wa" href="https://wa.me/2250595996025?text=Bonjour%2C%20je%20souhaite%20commander%20%3A%20Ruban%20lumineux%20STRIPE%205%20m" target="_blank">Commander sur WhatsApp</a></article><article class="card" data-cat="Bricolage">
+<div class="ph"><img src="img/perceuse.jpg" alt="Perceuse visseuse 18 V INVENTIV" loading="lazy"></div><h3>Perceuse visseuse 18 V INVENTIV</h3>
+<div class="pr"><b>110 000 F</b></div>
+<a class="wa" href="https://wa.me/2250595996025?text=Bonjour%2C%20je%20souhaite%20commander%20%3A%20Perceuse%20visseuse%2018%20V%20INVENTIV" target="_blank">Commander sur WhatsApp</a></article><article class="card" data-cat="Bricolage">
+<div class="ph"><img src="img/aspirateur.jpg" alt="Aspirateur eau et poussières WD 3" loading="lazy"></div><h3>Aspirateur eau et poussières WD 3</h3>
+<div class="pr"><b>134 000 F</b></div>
+<a class="wa" href="https://wa.me/2250595996025?text=Bonjour%2C%20je%20souhaite%20commander%20%3A%20Aspirateur%20eau%20et%20poussières%20WD%203" target="_blank">Commander sur WhatsApp</a></article><article class="card" data-cat="Jardin"><span class="badge">-25 %</span>
+<div class="ph"><img src="img/pot.jpg" alt="Pot Toscane carré XXL" loading="lazy"></div><h3>Pot Toscane carré XXL</h3>
+<div class="pr"><b>44 625 F</b><s>59 500 F</s></div>
+<a class="wa" href="https://wa.me/2250595996025?text=Bonjour%2C%20je%20souhaite%20commander%20%3A%20Pot%20Toscane%20carré%20XXL" target="_blank">Commander sur WhatsApp</a></article><article class="card" data-cat="Jardin">
+<div class="ph"><img src="img/jardiniere.jpg" alt="Jardinière Cancun 55 cm" loading="lazy"></div><h3>Jardinière Cancun 55 cm</h3>
+<div class="pr"><b>9 900 F</b></div>
+<a class="wa" href="https://wa.me/2250595996025?text=Bonjour%2C%20je%20souhaite%20commander%20%3A%20Jardinière%20Cancun%2055%20cm" target="_blank">Commander sur WhatsApp</a></article><article class="card" data-cat="Aménagement">
+<div class="ph"><img src="img/lavabo.jpg" alt="Lavabo Struktura 60 x 48 cm" loading="lazy"></div><h3>Lavabo Struktura 60 x 48 cm</h3>
+<div class="pr"><b>57 500 F</b></div>
+<a class="wa" href="https://wa.me/2250595996025?text=Bonjour%2C%20je%20souhaite%20commander%20%3A%20Lavabo%20Struktura%2060%20x%2048%20cm" target="_blank">Commander sur WhatsApp</a></article><article class="card" data-cat="Aménagement">
+<div class="ph"><img src="img/mitigeur.jpg" alt="Mitigeur lavabo Sligo chromé" loading="lazy"></div><h3>Mitigeur lavabo Sligo chromé</h3>
+<div class="pr"><b>43 000 F</b></div>
+<a class="wa" href="https://wa.me/2250595996025?text=Bonjour%2C%20je%20souhaite%20commander%20%3A%20Mitigeur%20lavabo%20Sligo%20chromé" target="_blank">Commander sur WhatsApp</a></article></div></section>
+<section class="sec" id="conseils"><h2>Vidéos et conseils</h2><p class="sub">Format court, pensé pour Instagram, TikTok et le statut WhatsApp</p>
+<div class="vids"><video src="video-luminaires.mp4" controls muted playsinline loop poster=""></video><video src="video-perceuse.mp4" controls muted playsinline loop></video>
+<div class="conseil"><h3>Réussir son rempotage</h3><ul><li>Un pot percé pour que l'eau s'évacue</li><li>Du terreau, pas la terre du jardin</li><li>Une couche de gravier au fond</li></ul><p style="margin-top:12px"><a href="#prod" style="font-weight:700;color:#E30613">Voir les pots et jardinières →</a></p></div></div></section>
+<footer id="mag"><div class="in"><div><img src="img/logo.png" style="height:36px;background:#fff;padding:6px 10px;border-radius:8px"><p style="margin-top:12px">Mr.Bricolage Côte d'Ivoire, Abidjan</p></div>
+<div><b style="color:#fff">Contact</b><p>+225 05 95 99 60 25<br>support@mrbricolage-ci.com</p></div><div><b style="color:#fff">Proposition de refonte</b><p>Maquette réalisée par nos Experts IA,<br>non affiliée au site officiel.</p></div></div></footer>
+<a class="fab" href="https://wa.me/2250595996025?text=Bonjour" target="_blank">💬 WhatsApp</a>
+<script>document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');
+document.querySelectorAll('.card').forEach(k=>k.style.display=(c.dataset.f=='*'||k.dataset.cat==c.dataset.f)?'':'none')})</script>
+</body></html>
